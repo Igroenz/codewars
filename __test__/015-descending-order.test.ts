@@ -4,9 +4,6 @@ test('returns argument in descending order', () => {
 
   const descendingOrder = (array: number): number => {
     const result = Number(array.toString().split("").sort().reverse().join(""));
-
-    console.log(result);
-    
     return result
   };
 
